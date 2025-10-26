@@ -100,6 +100,8 @@ While standard network encryption (HTTPS/WSS) and access controls apply to all p
 
 ## Getting Started
 
+Note: Ensure you have Node.js version 18.17 or later installed before proceeding.
+
 ### 1. Clone the Repository
 ```bash
 git clone https://github.com/sinharea/MernChat
